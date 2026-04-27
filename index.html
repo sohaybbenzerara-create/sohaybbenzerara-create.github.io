@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Thermal Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Industrial Thermal Monitor</h1>
+        
+        <div class="input-section">
+            <label for="materialSelect">Select Part Material:</label>
+            <select id="materialSelect">
+                <option value="120">Polycarbonate (Plastic)</option>
+                <option value="200">Aluminum Alloy</option>
+                <option value="260">PTFE (Teflon)</option>
+                <option value="425">Carbon Steel</option>
+                <option value="538">Stainless Steel</option>
+                <option value="1000">Inconel (Superalloy)</option>
+            </select>
+
+            <label for="tempInput">Current Temperature (°C):</label>
+            <div class="input-group">
+                <input type="number" id="tempInput" placeholder="0" step="0.1">
+            </div>
+        </div>
+
+        <button onclick="calculateLifespan()">Analyze Lifespan</button>
+
+        <div id="resultCard" class="result-card hidden">
+            <h2 id="statusText">--</h2>
+            <div id="hourDisplay">--</div>
+            <p id="adviceText"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
